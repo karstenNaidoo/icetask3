@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">iceTASK2</string>
+    <string name="hint_first_number">Enter first number</string>
+    <string name="hint_second_number">Enter second number</string>
+    <string name="btn_addition">Addition</string>
+    <string name="btn_subtraction">Subtraction</string>
+    <string name="btn_multiplication">Multiplication</string>
+    <string name="btn_square_root">Square Root</string>
+    <string name="result_label">Result: %1$s</string>
+    <string name="square_root_label">Square Root: %1$s</string>
+    <string name="result_initial">Result</string>
+    <string name="error_invalid_numbers">Please enter valid numbers</string>
+    <string name="error_invalid_number">Please enter a valid number</string>
+</resources>
